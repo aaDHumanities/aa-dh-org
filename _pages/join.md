@@ -8,9 +8,9 @@ author_profile: true
 
 Membership Of the Australasian Association for Digital Humanities is by calendar year.
 
-**2027 Membership:** Oxford University Press no longer manages membership for the Alliance of Digital Humanities Organizations, our umbrella organisation. We are arranging a new membership platform, and will update this page when the new process is live. Thank you for your patience.
+**2027 Membership:** Oxford University Press no longer manages membership for the Alliance of Digital Humanities Organizations, our umbrella organisation. We have arranged a temporary solution, outlined below, while we transition to CiviCRM.
 
-<!-- ## Membership Fee
+## Membership Fee
 
 **AUD $50** (including GST) per calendar year.
 
@@ -46,5 +46,5 @@ When you are done, send an email to the [aaDH Secretary](mailto:alex.shermon@uni
 
 ## Step 3: Await your Invoice
 
-When the payment is verified, the Secretary will issue you an invoice. -->
+When the payment is verified, the Secretary will issue you an invoice.
 
